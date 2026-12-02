@@ -34,6 +34,7 @@
     ./service-modules/claude-code.nix
     ./service-modules/monochrome.nix
     ./service-modules/easyeffects.nix
+    ./service-modules/Bonxie.nix
   ];
 
   ############### Modules ################
