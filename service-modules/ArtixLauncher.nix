@@ -50,6 +50,7 @@ in
 {
   config = {
     users.users.keio.homeMode = "0701";
+    nix.settings.extra-sandbox-paths = [ "/home/keio/Games/AQW" ];
 
     environment.systemPackages = [
       (pkgs.symlinkJoin {
