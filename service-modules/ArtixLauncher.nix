@@ -49,6 +49,8 @@ let
 in
 {
   config = {
+    users.users.keio.homeMode = "0701";
+
     environment.systemPackages = [
       (pkgs.symlinkJoin {
         name = pname;
