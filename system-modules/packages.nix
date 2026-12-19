@@ -39,7 +39,6 @@
     quintom-cursor-theme
 
     # Other Packages
-    discord
     telegram-desktop
     spotify
   ];
