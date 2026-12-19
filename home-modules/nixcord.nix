@@ -8,5 +8,9 @@
     discord.enable = true;
     discord.equicord.enable = true;
     vesktop.enable = false;
+
+    config.plugins = {
+      fakeNitro.enable = true;
+    };
   };
 }
