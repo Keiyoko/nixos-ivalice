@@ -5,7 +5,10 @@
 
   programs.nixcord = {
     enable = true;
-    discord.enable = false;   # set true if you still want the official client installed alongside
-    vesktop.enable = true;
+    discord.enable = true;
+    discord.vencord.enable = false;
+    discord.equicord.enable = true;
+    vesktop.enable = false;
   };
 }
+
