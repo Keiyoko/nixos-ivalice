@@ -9,6 +9,7 @@
     ./media.nix
     ./zen-browser.nix
     ./dank-shell.nix
+    ./nixcord.nix
   ];
 
   # Modules
