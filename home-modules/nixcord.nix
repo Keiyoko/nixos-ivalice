@@ -11,6 +11,9 @@
 
     config.plugins = {
       fakeNitro.enable = true;
+      noNitroUpsell.enable = true;
+      betterFolders.enable = true;
+      volumeBooster.enable = true;
     };
   };
 }
