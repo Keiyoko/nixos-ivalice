@@ -42,7 +42,4 @@
   modules.dms-greeter.enable = true;
   modules.steam.enable = true;
   modules.hardware.enable = true;
-
-  ############### Extra Settings #############
-  environment.sessionVariables.AMD_DEBUG = "nodcc";
 }
