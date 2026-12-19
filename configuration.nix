@@ -35,6 +35,7 @@
     ./service-modules/monochrome.nix
     ./service-modules/easyeffects.nix
     ./service-modules/Bonxie.nix
+    ./service-modules/flatpak.nix
   ];
 
   ############### Modules ################
