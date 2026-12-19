@@ -17,6 +17,10 @@
       url = "github:AvengeMedia/DankMaterialShell/stable";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    nixcord = {
+      url = "github:4evy/nixcord";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     sidra = {
       url = "github:wimpysworld/sidra";
       inputs.nixpkgs.follows = "nixpkgs";
