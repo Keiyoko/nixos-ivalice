@@ -47,7 +47,8 @@ etc/nixos/
 │   ├── qbittorrent.nix
 │   ├── monochrome.nix
 │   ├── easyeffects.nix
-│   └── claude-code.nix
+│   ├── claude-code.nix
+│   └── Bonxie.nix
 │
 └── home-modules/
     ├── home.nix
@@ -56,5 +57,6 @@ etc/nixos/
     ├── neovim.nix
     ├── media.nix
     ├── zen-browser.nix
-    └── dank-shell.nix
+    ├── dank-shell.nix
+    └── nixcord.nix
 ```
