@@ -5,8 +5,8 @@
 
   programs.nixcord = {
     enable = true;
-    discord.enable = true;
-    discord.equicord.enable = true;
+    discord.electron.enable = true;
+    discord.electron.clientMod = "equicord";
     vesktop.enable = false;
 
     config.plugins = {
@@ -14,3 +14,4 @@
     };
   };
 }
+
