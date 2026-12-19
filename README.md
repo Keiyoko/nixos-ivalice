@@ -48,8 +48,7 @@ etc/nixos/
 │   ├── monochrome.nix
 │   ├── easyeffects.nix
 │   ├── claude-code.nix
-│   ├── Bonxie.nix
-│   └── ArtixLauncher.nix
+│   └── Bonxie.nix
 │
 └── home-modules/
     ├── home.nix
